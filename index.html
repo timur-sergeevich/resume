@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Тимур Сергеевич — портфолио</title>
+<meta name="claude:search" content="Одностраничное портфолио вайбкодера на русском языке с разделами о работах и о себе.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8fa;--ink:#141a24;--muted:#525c6c;--line:#cfd4dd;--deep:#111f33;--gold:#8a6a24;color-scheme:light dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f141d;--ink:#e8ebf0;--muted:#a3adbd;--line:#2d3646;--deep:#1a2942;--gold:#d5b46a}}
+:root[data-theme="dark"]{--bg:#0f141d;--ink:#e8ebf0;--muted:#a3adbd;--line:#2d3646;--deep:#1a2942;--gold:#d5b46a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 "Golos Text",system-ui,sans-serif}
+.wrap{max-width:860px;margin:auto;padding:0 20px}
+nav{display:flex;gap:24px;flex-wrap:wrap;padding:20px 0}
+nav a{color:var(--muted);text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;font-weight:600;line-height:1.15}
+h1{font-size:clamp(2rem,9vw,4.5rem);margin-bottom:24px}
+h2{font-size:1.25rem}
+header{background:var(--deep);color:#fff;padding:56px 28px;border-bottom:3px solid #c9a24f}
+header .lead{color:#cbd5e6;max-width:30em}
+.greet{margin-top:32px;font-size:.95rem;color:#e0c27c}
+#works,#about{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:64px 0;border-bottom:1px solid var(--line)}
+#works .lead{color:var(--muted)}
+#about{grid-template-columns:2fr 1fr}
+#about h2{grid-column:2;grid-row:1;text-align:right;color:var(--gold)}
+#about .lead{grid-column:1;grid-row:1;font-size:1.05rem;line-height:1.65;color:var(--muted);border-left:2px solid var(--line);padding-left:20px}
+#contact{padding:64px 0 56px;text-align:center}
+.mail{display:inline-block;margin-top:16px;color:var(--ink);font-size:clamp(1.1rem,5vw,1.8rem);overflow-wrap:anywhere}
+@media (max-width:560px){#works,#about{grid-template-columns:1fr}#about h2,#about .lead{grid-column:1;grid-row:auto;text-align:left}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{background-image:radial-gradient(circle,rgba(255,255,255,.75) 1.5px,transparent 2px),radial-gradient(circle,rgba(255,255,255,.4) 1px,transparent 1.5px);background-size:110px 130px,70px 90px;animation:snow 24s linear infinite}
+@keyframes snow{to{background-position:0 520px,0 360px}}
+header::after{content:"";display:block;height:12px;margin:28px 0 -20px;background:radial-gradient(circle,#ffd98a 3px,rgba(255,217,138,.25) 5px,transparent 7px) 0 0/36px 12px repeat-x}
+#contact{background:#143d2e;color:#fff;border-top:3px solid #c9a24f;margin-bottom:40px}
+#contact h2::before,#contact h2::after{content:" ❄︎ ";color:#e0c27c}
+#contact .mail{display:block;color:#fff}
+@media (prefers-reduced-motion:reduce){header{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a href="#works">Работы</a>
+    <a href="#about">Обо мне</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+
+  <header>
+    <h1>Тимур<br>Сергеевич</h1>
+    <p class="lead">Вайбкодер. Превращаю идеи в проекты вместе с нейросетями.</p>
+    <p class="greet">С наступающим 2027 годом! Самое время начать что-то новое</p>
+  </header>
+
+  <section id="works">
+    <h2>Работы</h2>
+    <p class="lead">Здесь пока чистый лист. Первые проекты появятся на этом месте, как только будут готовы.</p>
+  </section>
+
+  <section id="about">
+    <h2>Обо мне</h2>
+    <p class="lead">Я в этом деле недавно, но уже кое-что понимаю и хочу расти дальше. А расти лучше всего на настоящих задачах, так что буду рад помочь с вашей.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Контакты</h2>
+    <a class="mail" href="mailto:timkasidoreva@gmail.com">timkasidoreva@gmail.com</a>
+  </section>
+</div>
+</body>
+</html>
